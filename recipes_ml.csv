@@ -1,0 +1,6 @@
+recipe_name,spaghetti,ground_beef,onion,garlic,canned_tomatoes,olive_oil,salt,pepper,vegetable_broth,basil,eggs,milk,cheese,butter,chicken_breast,broccoli,bell_pepper,soy_sauce,ginger,rice,avocado,lime,cilantro
+Spaghetti Bolognese,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Simple Tomato Soup,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Classic Omelette,0,0,1,0,0,0,1,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0
+Chicken Stir-fry,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,0,0,0
+Guacamole,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1
